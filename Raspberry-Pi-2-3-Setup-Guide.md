@@ -45,9 +45,6 @@ sudo apt-get install xorg
 sudo apt-get install --no-install-recommends lightdm
 sudo apt-get install matchbox-window-manager
 
-# NW.js (Chromium) dependencies
-sudo apt-get install libnss3-dev libgconf2-dev libgtk2.0-dev libnotify-dev
-
 # Goodies
 sudo apt-get install vim git htop
 ```
@@ -62,12 +59,12 @@ sudo adduser display
 
 ### Set up display (log in as `display`)
 
-Download NW.js ARMv7 binaries from [this repo](https://github.com/LeonardLaszlo/nw.js-armv7-binaries) and extract the latest version to `/home/pi`:
+Download the latest ARM build of Electron from [here](https://github.com/atom/electron/releases):
 
 ```bash
 cd
-wget https://github.com/LeonardLaszlo/nw.js-armv7-binaries/raw/master/nwjs-v0.12.2-linux-arm.tar.gz
-tar xvf nwjs-v0.12.2-linux-arm.tar.gz
+wget https://github.com/atom/electron/releases/download/v0.37.2/electron-v0.37.2-linux-arm.zip
+unzip electron-v0.37.2-linux-arm.zip -d electron
 ```
 
 ### Install Node.js
@@ -101,7 +98,7 @@ xset s off
 xset -dpms
 matchbox-window-manager &
 while true; do
-    $HOME/nwjs-v0.12.2-linux-arm/nw $HOME/display >> $HOME/display.log 2>&1
+    $HOME/electron/electron $HOME/display >> $HOME/display.log 2>&1
 done
 ```
 
@@ -135,5 +132,5 @@ Open `/etc/systemd/system/autologin@.service` as root and comment the following 
 cd display
 git pull
 npm run build
-pkill nw # nw will automatically restart
+pkill electron # Electron will automatically restart
 ```
