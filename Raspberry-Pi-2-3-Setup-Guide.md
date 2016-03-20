@@ -1,4 +1,4 @@
-These instructions are for setting up an ARMv7 Raspberry Pi as a production display server. The autostart implementation is based in part off of [this blog post](http://www.alandmoore.com/blog/2011/11/05/creating-a-kiosk-with-linux-and-x11-2011-edition/).
+These instructions are for setting up an ARMv7 Raspberry Pi as a production display which automatically launches the display on boot. The autostart implementation is based in part off of [this blog post](http://www.alandmoore.com/blog/2011/11/05/creating-a-kiosk-with-linux-and-x11-2011-edition/).
 
 ## Install operating system
 
