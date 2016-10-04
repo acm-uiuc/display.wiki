@@ -43,7 +43,7 @@ Install the following packages:
 # X11 things
 sudo apt-get install xorg
 sudo apt-get install --no-install-recommends lightdm
-sudo apt-get install matchbox-window-manager
+sudo apt-get install matchbox-window-manager fonts-liberation
 
 # Electron dependencies
 sudo apt-get install libgtk2.0-0 libxss1 libgconf-2-4 libnss3
