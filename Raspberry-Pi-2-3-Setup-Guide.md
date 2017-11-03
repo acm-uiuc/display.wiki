@@ -66,7 +66,7 @@ Download the latest ARM build of Electron from [here](https://github.com/atom/el
 
 ```bash
 cd
-wget https://github.com/atom/electron/releases/download/v0.37.2/electron-v0.37.2-linux-arm.zip
+wget https://github.com/electron/electron/releases/download/v1.6.15/electron-v1.6.15-linux-arm.zip
 unzip electron-v0.37.2-linux-arm.zip -d electron
 ```
 
