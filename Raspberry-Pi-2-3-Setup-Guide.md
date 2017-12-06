@@ -41,15 +41,22 @@ Install the following packages:
 
 ```bash
 # X11 things
-sudo apt-get install xorg
-sudo apt-get install --no-install-recommends lightdm
-sudo apt-get install matchbox-window-manager fonts-liberation
+sudo apt-get install xorg -y
+sudo apt-get install --no-install-recommends lightdm -y 
+sudo apt-get install matchbox-window-manager fonts-liberation -y
 
 # Electron dependencies
-sudo apt-get install libgtk2.0-0 libxss1 libgconf-2-4 libnss3
+sudo apt-get install libgtk2.0-0 libxss1 libgconf-2-4 libnss3 -y
 
 # Goodies
-sudo apt-get install vim git htop
+sudo apt-get install vim git htop -y
+```
+
+### Install Node.js
+
+```bash
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+sudo apt-get install nodejs
 ```
 
 ## Set up display user
@@ -65,18 +72,10 @@ sudo adduser display
 Download the latest ARM build of Electron from [here](https://github.com/atom/electron/releases):
 
 ```bash
+sudo su display
 cd
 wget https://github.com/electron/electron/releases/download/v1.6.15/electron-v1.6.15-linux-arm.zip
 unzip electron-v1.6.15-linux-arm.zip -d electron
-```
-
-### Install Node.js
-
-Install [nvm](https://github.com/creationix/nvm):
-
-```bash
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
-nvm install node
 ```
 
 ### Download and build ACM Display
